@@ -1,0 +1,62 @@
+# =========================
+# GENERAL
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / EDITOR
+# =========================
+.idea/
+.vscode/
+*.iml
+
+# =========================
+# LOGS
+# =========================
+*.log
+logs/
+
+# =========================
+# ENV FILES / SECRETS
+# =========================
+.env
+.env.*
+application-local.properties
+
+# =========================
+# JAVA / SPRING BOOT
+# =========================
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Maven
+.mvn/
+!backend/.mvn/wrapper/
+
+# Gradle
+.gradle/
+build/
+
+# =========================
+# ANGULAR / NODE
+# =========================
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+frontend/coverage/
+
+# npm
+npm-debug.log*
+package-lock.json
+
+# yarn
+yarn-error.log
+
+# =========================
+# OS / TEMP
+# =========================
+*.swp
+*.swo
+tmp/
+temp/

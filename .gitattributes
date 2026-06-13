@@ -1,0 +1,11 @@
+# Handle line endings automatically by default
+* text=auto
+
+# Explicitly force Windows batch files to use CRLF
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Explicitly force Linux shell scripts to use LF
+*.sh text eol=lf
+mvnw text eol=lf
+
